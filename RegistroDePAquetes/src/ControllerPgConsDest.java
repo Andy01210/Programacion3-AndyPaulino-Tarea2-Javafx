@@ -23,6 +23,7 @@ public class ControllerPgConsDest {
     @FXML
     public void AccionCargarDestinos(ActionEvent event){
         CargarDestinos();
+        LblMensaje.setText("Destinos cargados Exitosamente");
 
     }
 

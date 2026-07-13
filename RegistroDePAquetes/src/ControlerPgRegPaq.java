@@ -51,6 +51,7 @@ public void Initialize(){
 public void cargarComboBox(){
     ObservableList<Destino> lista = FXCollections.observableArrayList(ArchivoUtils.LeerDestinos());
     CbDestino.setItems(lista);
+    LblMensaje.setText("Destinos cargados Correctamente");
 
 }
 
@@ -76,6 +77,7 @@ public void Guardar(){
         double peso = Double.parseDouble(TxtPesoPaquete.getText());
         Destino destino = new Destino(String.valueOf(CbDestino.getValue()));
         ArchivoUtils.GuardarPaquete(new Paquete(Codigo, NombreDestinatario, peso, destino));
+       
     }
         
     } catch (Exception e) {

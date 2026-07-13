@@ -20,8 +20,8 @@ public class Paquete {
     public int getCodigo(){return Codigo;}
     public String getNombreDestino(){return NombreDestinatario;}
     public double getPeso(){return Peso;}
-    public Destino getDestino(){return destino;}
-    public String getDestinoNombre(){return destino.getDestino();}
+    public String getDestino(){return destino.getDestino();}
+   
 
     
 }

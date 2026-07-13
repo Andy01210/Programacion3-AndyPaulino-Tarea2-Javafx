@@ -34,14 +34,15 @@ private Label LblMensaje;
 @FXML
 public void initialize(){
 
-    TvcCodigo.setCellValueFactory(new PropertyValueFactory<>("Codigo"));
-    TvcDestinatario.setCellValueFactory(new PropertyValueFactory<>("NombreDestino"));
-    TvcPeso.setCellValueFactory(new PropertyValueFactory<>("Peso"));
-    TvcDestino.setCellValueFactory(new PropertyValueFactory<>("Destino"));
+    TvcCodigo.setCellValueFactory(new PropertyValueFactory<>("codigo"));
+    TvcDestinatario.setCellValueFactory(new PropertyValueFactory<>("nombreDestino"));
+    TvcPeso.setCellValueFactory(new PropertyValueFactory<>("peso"));
+    TvcDestino.setCellValueFactory(new PropertyValueFactory<>("DestinoNombre"));
+}
 
     
     
-}
+
 
 public void CargarPaquetes(){
     ObservableList<Paquete> lista = FXCollections.observableArrayList(ArchivoUtils.LeerPaquete()); 
@@ -52,6 +53,7 @@ public void CargarPaquetes(){
 public void AccionCargarPaquetes(){
     CargarPaquetes();
 }
+}
 
 
 
@@ -60,7 +62,7 @@ public void AccionCargarPaquetes(){
       
 
 
-}
+
 
     
 
