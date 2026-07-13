@@ -8,7 +8,7 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: AliceBlue;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: AliceBlue;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller = "ControllerPgConsDest">
    <children>
       <VBox alignment="CENTER" layoutX="244.0" layoutY="87.0" prefHeight="200.0" prefWidth="100.0" spacing="20.0" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="20.0">
          <children>
@@ -17,14 +17,17 @@
                   <Font name="System Bold" size="24.0" />
                </font>
             </Label>
-            <ListView id="LvConsultaDestino" prefHeight="200.0" prefWidth="200.0" />
+            <ListView fx:id="LvConsultaDestino" prefHeight="200.0" prefWidth="200.0" />
             <HBox alignment="CENTER" prefHeight="38.0" prefWidth="560.0" spacing="20.0">
                <children>
-                  <Button id="BtnCargarDestino" alignment="CENTER" maxHeight="30.0" maxWidth="120.0" mnemonicParsing="false" prefHeight="30.0" prefWidth="120.0" style="-fx-background-color: RoyalBlue;" text="Cargar Destino" />
+                  <Button fx:id="BtnCargarDestino" alignment="CENTER" maxHeight="30.0" maxWidth="120.0" mnemonicParsing="false" prefHeight="30.0" prefWidth="120.0" style="-fx-background-color: RoyalBlue;" text="Cargar Destino" onAction = "#AccionCargarDestinos"/>
                </children>
             </HBox>
-            <Label id="LblMensaje" text="Mensaje" />
+            <Label fx:id="LblMensaje" text="Mensaje" />
          </children>
       </VBox>
    </children>
 </AnchorPane>
+
+
+

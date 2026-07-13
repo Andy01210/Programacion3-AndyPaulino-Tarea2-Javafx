@@ -9,7 +9,7 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: AliceBlue;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: AliceBlue;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ControllerPgConsPaq">
    <children>
       <VBox alignment="CENTER" layoutX="244.0" layoutY="87.0" prefHeight="200.0" prefWidth="100.0" spacing="20.0" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="20.0">
          <children>
@@ -18,12 +18,12 @@
                   <Font name="System Bold" size="24.0" />
                </font>
             </Label>
-            <TableView prefHeight="200.0" prefWidth="200.0">
+            <TableView fx:id="TvTabla" prefHeight="200.0" prefWidth="200.0">
               <columns>
-                <TableColumn id="TvCodigo" prefWidth="75.0" text="Codigo" />
-                <TableColumn id="TvDestinatario" prefWidth="75.0" text="Destinatario" />
-                  <TableColumn id="TvPeso" prefWidth="75.0" text="Peso" />
-                  <TableColumn id="TvDestino" prefWidth="75.0" text="Destino" />
+                <TableColumn fx:id="TvcCodigo" prefWidth="75.0" text="Codigo" />
+                <TableColumn fx:id="TvcDestinatario"  prefWidth="75.0" text="Destinatario" />
+                  <TableColumn fx:id="TvcPeso" prefWidth="75.0" text="Peso" />
+                  <TableColumn fx:id="TvcDestino"  prefWidth="75.0" text="Destino" />
               </columns>
                <columnResizePolicy>
                   <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
@@ -31,10 +31,10 @@
             </TableView>
             <HBox alignment="CENTER" prefHeight="38.0" prefWidth="560.0" spacing="20.0">
                <children>
-                  <Button id="BtnCargarDestino" maxHeight="30.0" maxWidth="120.0" mnemonicParsing="false" prefHeight="30.0" prefWidth="120.0" style="-fx-background-color: RoyalBlue;" text="Cargar Destino" />
+                  <Button fx:id="BtnCargarDestino" maxHeight="30.0" maxWidth="120.0" mnemonicParsing="false" prefHeight="30.0" prefWidth="120.0" style="-fx-background-color: RoyalBlue;" text="Cargar Destino" onAction ="#AccionCargarPaquetes"/>
                </children>
             </HBox>
-            <Label id="LblMensaje" text="Mensaje" />
+            <Label fx:id="LblMensaje" text="Mensaje" />
          </children>
       </VBox>
    </children>

@@ -8,8 +8,7 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: AliceBlue;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: AliceBlue;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller = "ControllerPgPrincipal">
    <children>
       <VBox alignment="CENTER" layoutX="233.0" layoutY="51.0" prefHeight="200.0" prefWidth="100.0" spacing="40.0" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="40.0">
          <children>
@@ -27,27 +26,23 @@
       </VBox>
       <MenuBar layoutX="234.0" layoutY="2.0" style="-fx-background-color: beige;" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
         <menus>
-          <Menu id="MbRegistroPaquetes" mnemonicParsing="false" text="Registro de paquete">
+          <Menu fx:id="MbRegistroPaquetes" mnemonicParsing="false" text="Paquetes">
             <items>
+                  <MenuItem mnemonicParsing="false" onAction ="#AccionAbrirRegPaq" text="Registrar Paquete" />
+                  <MenuItem mnemonicParsing="false" onAction = "#AccionAbrirConsPaq" text="Consulta de Paquetes" />
               <MenuItem mnemonicParsing="false" text="Close" />
             </items>
           </Menu>
-          <Menu id="MbRegistroDestino" mnemonicParsing="false" text="Registro de Destino">
+          <Menu fx:id="MbRegistroDestino" mnemonicParsing="false" text="Destinos">
             <items>
-              <MenuItem mnemonicParsing="false" text="Delete" />
+                  <MenuItem mnemonicParsing="false" onAction = "#AccionAbrirRegDest" text="Registrar Destino" />
+                  <MenuItem mnemonicParsing="false" onAction = "#AccionAbrirConsDest" text="Consulta de Destinos" />
+              <MenuItem mnemonicParsing="false" text="Close" />
             </items>
           </Menu>
-          <Menu id="MbConsultaPaquetes" mnemonicParsing="false" text="Consulta de Paquetes">
-            <items>
-              <MenuItem mnemonicParsing="false" text="About" />
-            </items>
-          </Menu>
-            <Menu id="MbConsultaDestinos" mnemonicParsing="false" text="Consultas de Destinos">
-              <items>
-                <MenuItem mnemonicParsing="false" text="Action 1" />
-              </items>
-            </Menu>
         </menus>
       </MenuBar>
    </children>
 </AnchorPane>
+
+
